@@ -330,7 +330,7 @@ function controls(deltaTime) {
 const loader = new GLTFLoader().setPath('./models/gltf/');
 
 loader.load(
-  'level_blockout.glb',
+  'BLD_Ghost_city.glb',
   (gltf) => {
     scene.add(gltf.scene);
 
